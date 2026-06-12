@@ -1,0 +1,14 @@
+# Logs / local output
+*.log
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Local experiments
+*.local.ps1
+scratch/
